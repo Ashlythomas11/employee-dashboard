@@ -1,0 +1,65 @@
+/* 🌈 General Styles */
+body {
+  background: linear-gradient(to bottom right, #eef2f3, #dfe9f3);
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  min-height: 100vh;
+}
+
+/* 🔹 Gradient Text */
+.text-gradient {
+  background: linear-gradient(90deg, #007bff, #6610f2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* 👤 Employee Cards */
+.employee-card {
+  transition: all 0.3s ease;
+  border-radius: 15px;
+}
+.employee-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* 🟣 Avatar Circle */
+.avatar-circle {
+  display: inline-block;
+  width: 60px;
+  height: 60px;
+  line-height: 60px;
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+  color: white;
+  border-radius: 50%;
+  font-weight: bold;
+  font-size: 24px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* 📝 Form Styling */
+.form-card {
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: white;
+}
+.form-header {
+  background: linear-gradient(90deg, #007bff, #00c6ff);
+}
+.btn-gradient {
+  background: linear-gradient(90deg, #007bff, #00c6ff);
+  color: white;
+  border: none;
+  transition: all 0.3s ease;
+}
+.btn-gradient:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+}
+
+/* 💅 Responsive Fixes */
+@media (max-width: 768px) {
+  .employee-card {
+    margin-bottom: 20px;
+  }
+}
